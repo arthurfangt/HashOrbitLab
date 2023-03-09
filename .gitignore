@@ -1,0 +1,13 @@
+# Ignore local IDE/editor state
+.DS_Store
+# Node or build artifacts
+node_modules/
+dist/
+# Environment secrets
+.env
+# Coverage output
+coverage/
+# Log files
+*.log
+# Project guidelines (keep tracked)
+AGENTS.md
